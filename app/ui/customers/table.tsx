@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import { lusitana } from '@/app/ui/fonts';
-<<<<<<< HEAD
 import { FormattedCustomersTable } from '@/app/lib/definitions'; // Pastikan FormattedCustomersTable diimpor
 
 // Komponen tabel pelanggan. Sekarang menerima array 'customers' langsung.
@@ -13,34 +12,12 @@ export default async function CustomersTable({
 
   return (
     <div className="w-full">
-=======
-import Search from '@/app/ui/search';
-import {
-  CustomersTableType,
-  FormattedCustomersTable,
-} from '@/app/lib/definitions';
-
-export default async function CustomersTable({
-  customers,
-}: {
-  customers: FormattedCustomersTable[];
-}) {
-  return (
-    <div className="w-full">
-      <h1 className={`${lusitana.className} mb-8 text-xl md:text-2xl`}>
-        Customers
-      </h1>
-      <Search placeholder="Search customers..." />
->>>>>>> 16c997c9f89091c1189af10f5d08b672b1c26c42
       <div className="mt-6 flow-root">
         <div className="overflow-x-auto">
           <div className="inline-block min-w-full align-middle">
             <div className="overflow-hidden rounded-md bg-gray-50 p-2 md:pt-0">
               <div className="md:hidden">
-<<<<<<< HEAD
                 {/* Tampilan mobile untuk tabel pelanggan */}
-=======
->>>>>>> 16c997c9f89091c1189af10f5d08b672b1c26c42
                 {customers?.map((customer) => (
                   <div
                     key={customer.id}
