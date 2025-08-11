@@ -2,23 +2,20 @@
   "private": true,
   "scripts": {
     "build": "next build",
-<<<<<<< HEAD
+
     "dev": "next dev --turbopack",
-    "start": "next start"
-=======
+    "start": "next start",
     "dev": "next dev",
     "start": "next start",
     "seed": "node -r dotenv/config ./scripts/seed.js"
->>>>>>> 16c997c9f89091c1189af10f5d08b672b1c26c42
+
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
     "@tailwindcss/forms": "^0.5.10",
-<<<<<<< HEAD
+
     "@vercel/postgres": "^0.10.0",
 
-=======
->>>>>>> 16c997c9f89091c1189af10f5d08b672b1c26c42
     "autoprefixer": "10.4.20",
     "bcrypt": "^5.1.1",
     "clsx": "^2.1.1",
@@ -45,8 +42,5 @@
       "sharp"
     ]
   }
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> 16c997c9f89091c1189af10f5d08b672b1c26c42
+
